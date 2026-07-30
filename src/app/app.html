@@ -1,0 +1,26 @@
+<h1>{{tenQuan()}}</h1>
+<hr/>
+<button (click)='chonTraSuaThaiXanh()'>Trà Sữa Thái Xanh</button>
+<br/>
+<button (click)='chonTraSuaTruyenThong()'>Trà Sữa Truyền Thống</button>
+<br/>
+<button (click)='chonTraSuaSiCuLa()'>Trà Sữa SiCuLa</button>
+
+<h2>Thông tin trà sữa đang chọn: </h2>
+<p> Tên: {{selectedDrink().name}} </p>
+<p> Mô tả: {{selectedDrink().description}} </p>
+<p> Giá cơ bản: {{selectedDrink().giaCoBan | number}}VND</p>
+
+<h2> Bộ đếm số ly: </h2>
+<button (click)='giamSoLy()' aria-label="Giảm số ly">-</button>
+<p> Số ly: {{demSoLy()}}</p>
+<button (click)='tangSoLy()'aria-label="Tăng số ly">+</button>
+
+<h2> Tổng tiền cần thanh toán: {{tongTien() | number}}VND </h2>
+<h2> Danh sách topping đang chọn: </h2>
+<pre>{{toppingCanDung()|json}}</pre>
+
+<h2> Tổng tiền gốc: {{tongTien() |number}} VND</h2>
+<p> Tổng tiền sau khi giảm giá: {{tongTienSauGiamGia() |number }} VND</p>
+
+<h2> Tổng số topping: {{tongSoTopping()}}</h2>
